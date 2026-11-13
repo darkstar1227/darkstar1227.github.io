@@ -13,7 +13,8 @@ const ITHOME_SERIES = 'https://ithelp.ithome.com.tw/users/20163611/ironman/9343'
 /** A stacked page: pins at the bottom edge and gets covered by the next one. */
 function Page({ id, className, label, labelledBy, children }: { id?: string; className?: string; label?: string; labelledBy?: string; children: ReactNode }) {
   return (
-    <section id={id} className={`pin ${className ?? ''}`} aria-label={label} aria-labelledby={labelledBy}>
+    // tabIndex -1: nav jumps move focus here so keyboard users continue from the section they chose.
+    <section id={id} tabIndex={-1} className={`pin ${className ?? ''}`} aria-label={label} aria-labelledby={labelledBy}>
       {children}
     </section>
   )

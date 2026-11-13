@@ -15,7 +15,14 @@ body { margin: 0; background: var(--canvas); color: var(--text-primary); font-fa
 .pf h1, .pf h2, .pf h3, .pf p, .pf ul, .pf figure { margin: 0; }
 .pf ul { padding: 0; list-style: none; }
 .pf :focus-visible { outline: none; box-shadow: var(--focus-ring); border-radius: var(--radius-sm); }
-.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+/* Forced colors drop box-shadow, so the ring needs a real outline there. */
+@media (forced-colors: active) { .pf :focus-visible { outline: 2px solid CanvasText; outline-offset: 2px; } }
+/* Sections and <main> take focus only as jump targets (tabindex -1); they are not controls. */
+.pf [tabindex="-1"]:focus { outline: none; box-shadow: none; }
+.skip-link { position: fixed; z-index: 60; top: 12px; left: 12px; padding: 10px 16px; border-radius: var(--radius-pill); background: var(--surface-elevated); color: var(--text-primary); font-weight: 600; text-decoration: none; }
+.pf .skip-link { color: var(--text-primary); }
+.skip-link:not(:focus) { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.sr { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; border: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .icon { fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; flex: none; }
 main { position: relative; }
 
@@ -140,7 +147,7 @@ main { position: relative; }
 .progress { position: fixed; inset: 0 0 auto 0; height: 2px; z-index: 50; transform-origin: 0 50%; transform: scaleX(0); background: linear-gradient(90deg, var(--pigment-glacier), var(--pigment-mint) 45%, var(--pigment-apricot)); }
 .navslot { position: fixed; top: 16px; left: 0; right: 0; z-index: 40; display: flex; justify-content: center; align-items: center; gap: 12px; padding: 0 16px; pointer-events: none; view-transition-name: pf-nav; }
 .navslot > * { pointer-events: auto; }
-.nav { position: relative; flex: 0 1 1000px; min-width: 0; display: flex; align-items: center; gap: 8px; height: 52px; padding: 0 10px 0 18px; border-radius: var(--radius-pill); }
+.nav { anchor-name: --nav; position: relative; flex: 0 1 1000px; min-width: 0; display: flex; align-items: center; gap: 8px; height: 52px; padding: 0 10px 0 18px; border-radius: var(--radius-pill); }
 .nav-brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 600; font-size: 15px; white-space: nowrap; margin-right: 12px; }
 .pf .nav-brand { color: var(--text-primary); text-decoration: none; }
 .nav-links { display: flex; gap: 2px; }
@@ -187,7 +194,7 @@ main { position: relative; }
 .motion .stack[data-ready] .stack-card[data-out] { transition-duration: .48s; }
 .motion .stack[data-ready] .stack-card::after { transition: opacity .6s var(--ease-standard); }
 .stack-toggle { position: absolute; z-index: 5; right: 12px; top: 12px; width: 32px; height: 32px; display: grid; place-items: center; padding: 0; border: 0; border-radius: 50%; color: var(--text-secondary); background: #0b0d10a6; box-shadow: inset 0 0 0 1px var(--border-subtle); cursor: pointer; opacity: 0; transition: opacity .2s; }
-.stack:hover .stack-toggle, .stack-toggle:focus-visible, .stack-toggle[aria-pressed="true"] { opacity: 1; }
+.stack:hover .stack-toggle, .stack-toggle:focus-visible, .stack-toggle[data-paused] { opacity: 1; }
 .stack-toggle:hover { color: var(--text-primary); }
 @media (hover: none) { .stack-toggle { opacity: 1; } }
 .photo { border-radius: var(--radius-lg); overflow: hidden; background: var(--surface-2); box-shadow: var(--shadow-float), inset 0 0 0 1px var(--border-subtle); }
@@ -393,6 +400,10 @@ main { position: relative; }
   .nav-menu { display: inline-flex; }
   .nav-links { display: none; position: absolute; top: calc(100% + 8px); left: 0; right: 0; flex-direction: column; padding: 8px; border-radius: var(--radius-lg); background: var(--surface-elevated); box-shadow: var(--shadow-dialog); }
   .nav-links.is-open { display: flex; }
+  /* Popover menu: top layer, anchored under the nav. The fixed offsets come first as the fallback
+     where anchor() is unsupported (16px slot inset + 52px nav + 8px gap). */
+  .nav-links[popover] { position: fixed; inset: auto; top: 76px; left: 16px; right: 16px; position-anchor: --nav; top: calc(anchor(bottom) + 8px); left: anchor(left); right: anchor(right); width: auto; height: auto; max-height: calc(100dvh - 92px); margin: 0; border: 0; overflow: auto; color: inherit; }
+  .nav-links:popover-open { display: flex; }
   .pf .nav-link { padding: 12px 14px; }
 }
 @media (max-width: 600px) {

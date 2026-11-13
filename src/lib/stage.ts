@@ -153,6 +153,9 @@ export function goTo(id: string) {
   const top = idx >= 0 ? sceneTops[idx] : undefined
   if (top === undefined || !Number.isFinite(top)) return
   const target = id === 'top' ? 0 : top
+  // The click's default navigation is cancelled, so move focus by hand: keyboard and screen reader
+  // users then continue from the chosen section. preventScroll leaves the scrolling to the code below.
+  document.getElementById(id)?.focus({ preventScroll: true })
   const jump = () => window.scrollTo({ top: target, behavior: 'instant' })
   if (reduceMotion || !document.startViewTransition) {
     window.scrollTo({ top: target, behavior: reduceMotion ? 'instant' : 'smooth' })

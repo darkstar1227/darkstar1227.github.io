@@ -32,6 +32,8 @@ export const I18N = {
   "en": {
     "brand": "Hao-Ting Lee",
     "navLabel": "Main navigation",
+    "skipLabel": "Skip to content",
+    "menuLabel": "Menu",
     "langLabel": "Language",
     "nav": [
       {
@@ -718,6 +720,8 @@ export const I18N = {
   "zh": {
     "brand": "李浩廷",
     "navLabel": "主要導覽",
+    "skipLabel": "跳到主要內容",
+    "menuLabel": "選單",
     "langLabel": "語言",
     "nav": [
       {

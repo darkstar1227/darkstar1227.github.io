@@ -111,7 +111,7 @@ export function PhotoStack({ alt, pauseLabel, playLabel }: { alt: string; pauseL
             <picture>
               <source type="image/avif" sizes={SIZES} srcSet={srcSet(p.base, 'avif', STACK_WIDTHS)} />
               <source type="image/webp" sizes={SIZES} srcSet={srcSet(p.base, 'webp', STACK_WIDTHS)} />
-              <img src={`${p.base}-540.webp`} width={741} height={1058} alt="" loading="lazy" decoding="async" />
+              <img src={`${p.base}-540.webp`} width={741} height={1058} alt="" fetchPriority="low" loading="lazy" decoding="async" />
             </picture>
             <Caption />
           </figure>
@@ -122,7 +122,7 @@ export function PhotoStack({ alt, pauseLabel, playLabel }: { alt: string; pauseL
           type="button"
           className="stack-toggle"
           aria-label={userPaused ? playLabel : pauseLabel}
-          aria-pressed={userPaused}
+          data-paused={userPaused ? '' : undefined}
           onClick={(e) => {
             e.stopPropagation()
             setUserPaused((v) => !v)

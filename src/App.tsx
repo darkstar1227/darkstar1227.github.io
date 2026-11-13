@@ -45,10 +45,13 @@ export default function App() {
 
   return (
     <div className="pf">
+      <a className="skip-link" href="#main">
+        {t.skipLabel}
+      </a>
       <Progress />
       <NavBar t={t} lang={lang} onLang={onLang} />
       <ChapterPill lang={lang} />
-      <main>
+      <main id="main" tabIndex={-1}>
         <Hero t={t} />
         <Traction t={t} />
         <Mission t={t} />

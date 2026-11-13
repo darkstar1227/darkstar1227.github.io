@@ -1,5 +1,6 @@
 /* Prism design tokens (Graphite theme). Source: Prism design system tokens.json. */
 :root{
+  color-scheme:dark;
   --graphite-950:#0b0d10;
   --graphite-900:#12161b;
   --graphite-850:#1a2027;

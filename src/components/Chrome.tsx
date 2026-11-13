@@ -1,9 +1,20 @@
-import { memo, useState, useSyncExternalStore } from 'react'
+import { memo, useEffect, useRef, useState, useSyncExternalStore } from 'react'
 import { CHAPTERS, SCENES, type Copy, type Lang } from '../data/content'
 import { getScene, getServerScene, subscribeScene } from '../lib/stage'
 import { Icon } from './ui'
 
 const useScene = () => useSyncExternalStore(subscribeScene, getScene, getServerScene)
+
+/** Matches the CSS breakpoint where the nav collapses into a menu (app.css, max-width: 760px). */
+const NARROW = '(max-width: 760px)'
+const subscribeNarrow = (cb: () => void) => {
+  const mq = window.matchMedia(NARROW)
+  mq.addEventListener('change', cb)
+  return () => mq.removeEventListener('change', cb)
+}
+// The server renders the wide layout; the client switches after hydration.
+const useNarrow = () => useSyncExternalStore(subscribeNarrow, () => window.matchMedia(NARROW).matches, () => false)
+const supportsPopover = () => Object.hasOwn(HTMLElement.prototype, 'popover')
 
 const STAR = 'M26 16Q27.3 24.7 36 26Q27.3 27.3 26 36Q24.7 27.3 16 26Q24.7 24.7 26 16Z'
 
@@ -49,8 +60,31 @@ function BrandMark() {
 /** Fixed glass nav. Only this and the chapter pill re-render when the active section changes. */
 export const NavBar = memo(function NavBar({ t, lang, onLang }: { t: Copy; lang: Lang; onLang: (l: Lang) => void }) {
   const scene = useScene()
+  const narrow = useNarrow()
   const [open, setOpen] = useState(false)
+  const list = useRef<HTMLUListElement>(null)
   const current = `#${SCENES[scene]}`
+  // Narrow layout with popover support: the list is a native popover (light dismiss, Escape, top layer).
+  // Without popover support it falls back to the class-toggled disclosure.
+  const asPopover = narrow && supportsPopover()
+
+  useEffect(() => {
+    const ul = list.current
+    if (!ul || !asPopover) return
+    const onToggle = (e: Event) => setOpen((e as ToggleEvent).newState === 'open')
+    ul.addEventListener('toggle', onToggle)
+    return () => {
+      ul.removeEventListener('toggle', onToggle)
+      setOpen(false)
+    }
+  }, [asPopover])
+
+  const close = () => {
+    const ul = list.current
+    if (asPopover && ul?.matches(':popover-open')) ul.hidePopover()
+    else setOpen(false)
+  }
+
   return (
     <div className="navslot">
       <nav className="nav glass-control" aria-label={t.navLabel}>
@@ -58,13 +92,19 @@ export const NavBar = memo(function NavBar({ t, lang, onLang }: { t: Copy; lang:
           <BrandMark />
           {t.brand}
         </a>
-        <button className="nav-menu" type="button" aria-expanded={open} aria-controls="nav-links" aria-label="Menu" onClick={() => setOpen((o) => !o)}>
+        <button
+          className="nav-menu"
+          type="button"
+          aria-controls="nav-links"
+          aria-label={t.menuLabel}
+          {...(asPopover ? { popoverTarget: 'nav-links' } : { 'aria-expanded': open, onClick: () => setOpen((o) => !o) })}
+        >
           <Icon name={open ? 'close' : 'menu'} />
         </button>
-        <ul id="nav-links" className={`nav-links${open ? ' is-open' : ''}`}>
+        <ul ref={list} id="nav-links" className={`nav-links${!asPopover && open ? ' is-open' : ''}`} {...(asPopover ? { popover: 'auto' as const } : {})}>
           {t.nav.map((n) => (
             <li key={n.href}>
-              <a className="nav-link" href={n.href} aria-current={n.href === current ? 'true' : undefined} onClick={() => setOpen(false)}>
+              <a className="nav-link" href={n.href} aria-current={n.href === current ? 'true' : undefined} onClick={close}>
                 {n.label}
               </a>
             </li>
