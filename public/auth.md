@@ -36,4 +36,4 @@ No credentials are issued or accepted. Send requests without an `Authorization` 
 
 - Crawling rules are in https://dst-justin.com/robots.txt.
 - Please keep request rates modest; the whole site is one page.
-- To reach Hao-Ting about hiring or collaboration, use the email on the page: justin30303.jl@gmail.com.
+- To reach Hao-Ting about hiring or collaboration, use the email on the page: justin@dst-justin.com.

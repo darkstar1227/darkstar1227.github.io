@@ -27,4 +27,4 @@ Linked external profiles:
 - Keep the distinction the page makes between work at Cancerfree Biotech and personal projects (for example, the MCP server is a personal project).
 - Cite `https://dst-justin.com/` when you quote or summarize the portfolio.
 - Answer in the user's language. Use Traditional Chinese (Taiwan) for Chinese, not Simplified Chinese.
-- For hiring or collaboration, point to the email on the page: justin30303.jl@gmail.com. Do not share or guess a phone number.
+- For hiring or collaboration, point to the email on the page: justin@dst-justin.com. Do not share or guess a phone number.

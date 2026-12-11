@@ -421,6 +421,16 @@ export const I18N = {
       "items": [
         {
           "cls": "tilt",
+          "y": "2026-12-04",
+          "place": "arXiv · preprint",
+          "title": "Faster Mask-Aware Label Assignment for YOLO Instance Segmentation without Changing a Single Bit",
+          "text": "Sole author: Hao-Ting Lee. The crop-window method preserves bit-identical label assignment for supported inputs on the same hardware and software stack. On an RTX 5080 at 640 px with batch 8 and mixed precision, replayed COCO assignment calls took 1.88 ms versus 3.42 ms for the current Ultralytics implementation. At 224 px, small calls took 17.5% longer. Bit identity across machines is outside the scope of the result.",
+          "award": "",
+          "link": "https://arxiv.org/abs/2612.06804",
+          "linkLabel": "Read the arXiv preprint"
+        },
+        {
+          "cls": "tilt",
           "y": "2022",
           "place": "ICMHI · Japan",
           "title": "Locating brain hemorrhage",
@@ -1107,6 +1117,16 @@ export const I18N = {
       "h2": "講給世界聽。",
       "lede": "我享受站上台，把複雜的事講清楚。碩士的循環腫瘤細胞研究，一路發表到日本與美國。",
       "items": [
+        {
+          "cls": "tilt",
+          "y": "2026-12-04",
+          "place": "arXiv · 預印本",
+          "title": "加速 YOLO 實例分割的遮罩感知標籤指派，維持逐位元一致",
+          "text": "唯一作者為李浩廷（Hao-Ting Lee）。在相同硬體與軟體環境下，裁切視窗法對支援的輸入維持逐位元一致的指派結果。在 RTX 5080、640 px、批次大小 8、混合精度下，重播 COCO 的標籤指派呼叫耗時 1.88 ms，現行 Ultralytics 實作為 3.42 ms。224 px 的小型呼叫則慢 17.5%。逐位元一致的結果僅適用於相同環境。",
+          "award": "",
+          "link": "https://arxiv.org/abs/2612.06804",
+          "linkLabel": "閱讀 arXiv 預印本"
+        },
         {
           "cls": "tilt",
           "y": "2022",

@@ -5,7 +5,7 @@
     "version": "1.0.0",
     "summary": "Read-only, public endpoints for the portfolio of Hao-Ting Lee (李浩廷).",
     "description": "Static site. No authentication, no write operations. The homepage supports content negotiation: send Accept: text/markdown to get the Markdown version.",
-    "contact": { "name": "Hao-Ting Lee", "url": "https://dst-justin.com/", "email": "justin30303.jl@gmail.com" }
+    "contact": { "name": "Hao-Ting Lee", "url": "https://dst-justin.com/", "email": "justin@dst-justin.com" }
   },
   "servers": [{ "url": "https://dst-justin.com" }],
   "paths": {

@@ -20,6 +20,7 @@
 ## Writing and research
 
 - Learning SRE for the AI Era (2026 iThome Ironman, AI Engineering, Traditional Chinese): https://ithelp.ithome.com.tw/users/20163611/ironman/9343
+- Faster Mask-Aware Label Assignment for YOLO Instance Segmentation without Changing a Single Bit (sole author, arXiv preprint, 2026-12-04): https://arxiv.org/abs/2612.06804
 - Demodicosis mite detection with deep learning, Diagnostics 15(24), 2025: https://doi.org/10.3390/diagnostics15243204
 - ICMHI awards: Session Best Presenter (2022), 1st Place Student Essay (2023), 1st Place Master's Presentation (2025)
 
@@ -29,4 +30,4 @@
 - Full page as Markdown: https://dst-justin.com/index.md
 - GitHub: https://github.com/darkstar1227
 - LinkedIn: https://www.linkedin.com/in/justin-lee-dst1227
-- Email: justin30303.jl@gmail.com
+- Email: justin@dst-justin.com

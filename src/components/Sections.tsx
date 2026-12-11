@@ -5,7 +5,7 @@ import { reveal } from '../lib/reveal'
 import { PhotoStack } from './PhotoStack'
 import { Badge, Button, Card, Counter, Eyebrow, Heading, LensTitle, Icon, Pigment } from './ui'
 
-const EMAIL = 'mailto:justin30303.jl@gmail.com'
+const EMAIL = 'mailto:justin@dst-justin.com'
 const LINKEDIN = 'https://www.linkedin.com/in/justin-lee-dst1227'
 const GITHUB = 'https://github.com/darkstar1227'
 const ITHOME_SERIES = 'https://ithelp.ithome.com.tw/users/20163611/ironman/9343'
@@ -491,7 +491,7 @@ export function Contact({ t }: { t: Copy }) {
             </p>
             <div className="contact-cta" {...reveal('rise', 3)}>
               <Button href={EMAIL} variant="primary" icon="inbox">
-                justin30303.jl@gmail.com
+                justin@dst-justin.com
               </Button>
               <Button href={LINKEDIN} icon="user">
                 LinkedIn
