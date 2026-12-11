@@ -22,6 +22,7 @@
 - Learning SRE for the AI Era (2026 iThome Ironman, AI Engineering, Traditional Chinese): https://ithelp.ithome.com.tw/users/20163611/ironman/9343
 - Faster Mask-Aware Label Assignment for YOLO Instance Segmentation without Changing a Single Bit (sole author, arXiv preprint, 2026-12-04): https://arxiv.org/abs/2612.06804
 - Demodicosis mite detection with deep learning, Diagnostics 15(24), 2025: https://doi.org/10.3390/diagnostics15243204
+- AACR Annual Meeting 2025 (Chicago, April 25–30, 2025): a first-author poster (LB109) on an automated approach for real-time monitoring of circulating tumor cell (CTC) tumoroid development — https://doi.org/10.1158/1538-7445.AM2025-LB109
 - ICMHI awards: Session Best Presenter (2022), 1st Place Student Essay (2023), 1st Place Master's Presentation (2025)
 
 ## Links

@@ -417,7 +417,7 @@ export const I18N = {
       "eyebrow": "Talks & recognition",
       "h1": "Telling the world",
       "h2": "about the research.",
-      "lede": "I enjoy getting on stage and making something complex clear. My master's work on circulating tumor cells went to Japan and the US.",
+      "lede": "I presented medical imaging research at ICMHI in Japan and shared work on circulating tumor cells as a poster at the AACR Annual Meeting in Chicago.",
       "items": [
         {
           "cls": "tilt",
@@ -463,11 +463,11 @@ export const I18N = {
           "cls": "tilt",
           "y": "2025",
           "place": "AACR Annual Meeting · Chicago",
-          "title": "Monitoring CTC tumoroids",
-          "text": "First-author poster on an automated approach for real-time tumoroid monitoring.",
+          "title": "Real-time monitoring of CTC tumoroids",
+          "text": "I presented a first-author poster (LB109) on an automated approach for real-time monitoring of circulating tumor cell (CTC) tumoroid development at the AACR Annual Meeting 2025 in Chicago (April 25–30, 2025).",
           "award": "",
-          "link": "",
-          "linkLabel": ""
+          "link": "https://doi.org/10.1158/1538-7445.AM2025-LB109",
+          "linkLabel": "Read the conference abstract"
         },
         {
           "cls": "tilt d1",
@@ -484,7 +484,7 @@ export const I18N = {
           "y": "2025.07",
           "place": "Yuan Ze University · M.Sc. thesis",
           "title": "CTC image segmentation",
-          "text": "Cell segmentation, time-series and one-class anomaly detection. Advisor: Dr. Ting-Ying Chien.",
+          "text": "My master’s thesis addressed two questions: how to segment circulating tumor cells in microscopy images, and how to classify culture status from images taken across three time points. I compared segmentation architectures and crop scales, using patient-level stratified cross-validation so images from the same patient never crossed splits. Performance was evaluated with F1 for segmentation and AUC for image-sequence classification. Advisor: Dr. Ting-Ying Chien.",
           "award": "",
           "link": "",
           "linkLabel": ""
@@ -1115,7 +1115,7 @@ export const I18N = {
       "eyebrow": "上台與獲獎",
       "h1": "把研究",
       "h2": "講給世界聽。",
-      "lede": "我享受站上台，把複雜的事講清楚。碩士的循環腫瘤細胞研究，一路發表到日本與美國。",
+      "lede": "我在日本的 ICMHI 報告醫學影像研究，也在芝加哥的 AACR 年會以海報發表循環腫瘤細胞研究。",
       "items": [
         {
           "cls": "tilt",
@@ -1161,11 +1161,11 @@ export const I18N = {
           "cls": "tilt",
           "y": "2025",
           "place": "AACR 年會 · 芝加哥",
-          "title": "CTC 類器官即時監測",
-          "text": "第一作者海報，發表自動化即時監測方法。",
+          "title": "CTC 類腫瘤體即時監測",
+          "text": "我在芝加哥舉行的 AACR Annual Meeting 2025（2025 年 4 月 25 至 30 日）發表第一作者海報（LB109），主題是循環腫瘤細胞（CTC）類腫瘤發展的自動化即時監測。",
           "award": "",
-          "link": "",
-          "linkLabel": ""
+          "link": "https://doi.org/10.1158/1538-7445.AM2025-LB109",
+          "linkLabel": "閱讀會議摘要"
         },
         {
           "cls": "tilt d1",
@@ -1182,7 +1182,7 @@ export const I18N = {
           "y": "2025.07",
           "place": "元智大學 · 碩士論文",
           "title": "循環腫瘤細胞影像分割",
-          "text": "細胞分割、時間序列與 one-class 異常偵測。指導教授 Dr. Ting-Ying Chien。",
+          "text": "我的碩士研究聚焦兩個問題：如何在顯微影像中分割循環腫瘤細胞，以及如何以三個時間點的影像判別培養狀態。我比較不同分割架構與裁切尺度，並以病人為單位切分資料進行分層交叉驗證，避免同一病人的影像跨集外洩。論文以 F1 評估分割表現，並以 AUC 評估影像序列分類。指導教授：Dr. Ting-Ying Chien。",
           "award": "",
           "link": "",
           "linkLabel": ""
