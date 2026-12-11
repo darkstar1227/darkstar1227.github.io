@@ -15,7 +15,7 @@
 - LabReport: lab records app that replaced a paid SaaS (Ragic)
 - PubBrain: PubMed RAG pipeline on PostgreSQL and pgvector
 - Eatable (personal project): OAuth MCP server with an Agent Skill, used daily with Claude
-- devops-lab (personal project): Kubernetes, Terraform and observability practice lab — https://github.com/darkstar1227/devops-lab
+- devops-lab (personal project, local learning lab, not production): Kubernetes, Terraform and observability practice lab with Rockcraft chiselled Ubuntu image, Trivy scanning, syft SBOM and keyless cosign signing in GitHub Actions CI — https://github.com/darkstar1227/devops-lab
 
 ## Writing and research
 

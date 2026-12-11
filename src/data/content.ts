@@ -318,9 +318,9 @@ export const I18N = {
           "t2": "still building",
           "icon": "sparkle",
           "kw": "Curiosity",
-          "a": "When I want to understand something, I build one. To manage my own dev accounts I wrote ",
+          "a": "When I want to understand something, I build a working example. To manage my own dev accounts, I built ",
           "s": "Relay, a cross-platform CLI published on npm",
-          "b": ". To learn the delivery chain I keep devops-lab: one small app taken through image signing, Kubernetes, Terraform and CI.",
+          "b": ". To learn the delivery chain, I keep devops-lab (a local learning lab, not production): one small app taken through Rockcraft chiselled Ubuntu packaging, Trivy scanning, syft SBOM, keyless cosign signing, Kubernetes, Terraform, and GitHub Actions CI.",
           "proof": "I also wrote a 30-day 2026 iThome Ironman series, Learning SRE for the AI Era."
         }
       ]
@@ -406,7 +406,7 @@ export const I18N = {
           "cls": "rv d2",
           "title": "devops-lab",
           "meta": "Learning lab · open source",
-          "text": "One FastAPI app carried through the delivery chain: a signed chiselled Ubuntu image, a hardened Kubernetes deployment that rejects unsigned images, Terraform-managed monitoring, and CI on kind. Runs on a laptop, not production.",
+          "text": "One FastAPI app carried through the delivery chain: packaging a chiselled Ubuntu rock with Rockcraft, running GitHub Actions CI for Trivy scanning, syft SPDX SBOM generation, and keyless cosign signing and verification, plus a hardened Kubernetes deployment that rejects unsigned images, Terraform-managed monitoring, and kind e2e CI. A local learning lab, not production.",
           "why": "→ Run · How I work: clear limits",
           "link": "https://github.com/darkstar1227/devops-lab",
           "linkLabel": "View on GitHub"
@@ -1016,9 +1016,9 @@ export const I18N = {
           "t2": "還在動手做",
           "icon": "sparkle",
           "kw": "好奇心",
-          "a": "想搞懂一件事，我會直接做一個出來。為了管理自己的開發帳號，我寫了",
-          "s": "跨平台 CLI Relay 並發布到 npm",
-          "b": "；為了理解交付鏈，我持續維護 devops-lab：把一個小應用從映像簽章一路帶到 Kubernetes、Terraform 和 CI。",
+          "a": "想搞懂一件事，我會直接做一個出來。為了管理自己的開發帳號，我做了",
+          "s": "跨平台 CLI 工具 Relay 並發布到 npm",
+          "b": "；為了理解交付鏈，我持續維護 devops-lab（本機學習 lab，非正式環境）：把一個小應用走過 Rockcraft chiselled Ubuntu 打包、Trivy 掃描、syft SBOM、cosign 無金鑰簽章，以及 Kubernetes、Terraform 與 GitHub Actions CI。",
           "proof": "也完成了 30 天的 2026 iThome 鐵人賽系列《Learning SRE for the AI Era》。"
         }
       ]
@@ -1104,7 +1104,7 @@ export const I18N = {
           "cls": "rv d2",
           "title": "devops-lab",
           "meta": "學習實驗 · 開源",
-          "text": "把一個 FastAPI 應用走完整條交付鏈：簽章的 chiselled Ubuntu 映像、拒絕未簽章映像的強化 Kubernetes 部署、用 Terraform 管理的監控，以及在 kind 上跑的 CI。在筆電上運行，不是正式環境。",
+          "text": "把一個 FastAPI 應用走完整條交付鏈：使用 Rockcraft 打包 chiselled Ubuntu 映像，透過 GitHub Actions 串接 Trivy 掃描、syft SPDX SBOM 與 cosign 無金鑰簽章驗證，再接上拒絕未簽章映像的強化 Kubernetes 部署、Terraform 管理的監控，以及在 kind 上跑的 e2e CI。僅為本機學習 lab，並非正式環境。",
           "why": "→ Run · 做事方式：邊界講清楚",
           "link": "https://github.com/darkstar1227/devops-lab",
           "linkLabel": "在 GitHub 查看"
