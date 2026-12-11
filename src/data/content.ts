@@ -181,10 +181,10 @@ export const I18N = {
           "stage": "What's next",
           "tone": "accent",
           "title": "Building systems teams rely on",
-          "org": "Open to backend, internal tools, platform, AI engineering and SRE roles",
+          "org": "Open to backend, internal tools, platform, AI engineering, and SRE roles",
           "a": "Next is depth: ",
           "s": "becoming an engineer who designs, deploys and operates reliable software and AI systems",
-          "b": ", in Taiwan or abroad. I documented the path in my iThome Ironman series."
+          "b": ", in Taiwan or abroad. I documented parts of this practice in my 2026 iThome Ironman series, Learning SRE for the AI Era."
         }
       ]
     },
@@ -201,7 +201,7 @@ export const I18N = {
           "name": "Build",
           "desc": "From requirements to a working product: APIs, databases, auth and the interfaces people actually use.",
           "feats": [
-            "FastAPI · React · Next.js · Vue.js",
+            "FastAPI · React · Next.js · Vue.js · TypeScript",
             "PostgreSQL · Supabase · Neon · pgvector",
             "Internal tools for lab, operations and e-commerce teams"
           ]
@@ -319,7 +319,7 @@ export const I18N = {
           "a": "When I want to understand something, I build a working example. To manage my own dev accounts, I built ",
           "s": "Relay, a cross-platform CLI published on npm",
           "b": ". To learn the delivery chain, I keep devops-lab (a local learning lab, not production): one small app taken through Rockcraft chiselled Ubuntu packaging, Trivy scanning, syft SBOM, keyless cosign signing, Kubernetes, Terraform, and GitHub Actions CI.",
-          "proof": "I also wrote a 30-day 2026 iThome Ironman series, Learning SRE for the AI Era."
+          "proof": "Also wrote the 2026 iThome Ironman series, Learning SRE for the AI Era."
         }
       ]
     },
@@ -533,7 +533,7 @@ export const I18N = {
       "b": ", finding my specialty through hands-on work.",
       "writeTag": "2026 iThome Ironman · AI Engineering",
       "writeTitle": "Learning SRE for the AI Era",
-      "writeText": "My contest series, from an SRE lab to production AI reliability: FastAPI, Prometheus, Grafana, Loki, OpenTelemetry and LLM tracing, applied to SLOs, error budgets, failure injection and incidents.",
+      "writeText": "My 2026 iThome Ironman series (AI Engineering track). Built an SRE learning lab with FastAPI, Prometheus, Grafana, Loki, OpenTelemetry, and LangSmith to practice diagnosing system issues through fault injection, service metrics (SLIs/SLOs), and LLM tracing.",
       "writeLinkIthome": "Read the series on iThome",
       "writeLink": "Lab code on GitHub",
       "writePicksLabel": "Selected articles (in Traditional Chinese)",
@@ -706,6 +706,10 @@ export const I18N = {
               "cls": ""
             },
             {
+              "name": "TypeScript",
+              "cls": ""
+            },
+            {
               "name": "C++",
               "cls": ""
             },
@@ -714,7 +718,7 @@ export const I18N = {
               "cls": ""
             }
           ],
-          "note": "TypeScript work is AI-assisted."
+          "note": ""
         }
       ]
     },
@@ -880,7 +884,7 @@ export const I18N = {
           "org": "尋找後端、內部工具、平台、AI 工程與 SRE 職位",
           "a": "接下來的重點是深度：",
           "s": "成為能設計、部署並維運可靠軟體與 AI 系統的工程師",
-          "b": "，在台灣或海外都可以。這段路我寫成了 iThome 鐵人賽系列。"
+          "b": "，在台灣或海外都可以。這段練習也整理成 2026 iThome 鐵人賽系列《Learning SRE for the AI Era》。"
         }
       ]
     },
@@ -897,7 +901,7 @@ export const I18N = {
           "name": "Build 建置",
           "desc": "從需求到能用的產品：API、資料庫、驗證，以及人們真正會用的介面。",
           "feats": [
-            "FastAPI · React · Next.js · Vue.js",
+            "FastAPI · React · Next.js · Vue.js · TypeScript",
             "PostgreSQL · Supabase · Neon · pgvector",
             "為實驗室、營運與電商團隊打造內部工具"
           ]
@@ -1015,7 +1019,7 @@ export const I18N = {
           "a": "想搞懂一件事，我會直接做一個出來。為了管理自己的開發帳號，我做了",
           "s": "跨平台 CLI 工具 Relay 並發布到 npm",
           "b": "；為了理解交付鏈，我持續維護 devops-lab（本機學習 lab，非正式環境）：把一個小應用走過 Rockcraft chiselled Ubuntu 打包、Trivy 掃描、syft SBOM、cosign 無金鑰簽章，以及 Kubernetes、Terraform 與 GitHub Actions CI。",
-          "proof": "也完成了 30 天的 2026 iThome 鐵人賽系列《Learning SRE for the AI Era》。"
+          "proof": "也撰寫了 2026 iThome 鐵人賽系列《Learning SRE for the AI Era》。"
         }
       ]
     },
@@ -1229,7 +1233,7 @@ export const I18N = {
       "b": "的工程師，在動手的過程中找到最適合的專長。",
       "writeTag": "2026 iThome 鐵人賽 · AI Engineering",
       "writeTitle": "Learning SRE for the AI Era",
-      "writeText": "我的參賽系列：從 SRE Lab 到 Production AI Reliability。用 FastAPI、Prometheus、Grafana、Loki、OpenTelemetry 與 LLM Tracing，實作 SLO、Error Budget、故障注入與事故處理。",
+      "writeText": "我的 2026 iThome 鐵人賽系列（AI Engineering 組）。使用 FastAPI、Prometheus、Grafana、Loki、OpenTelemetry 與 LangSmith 搭建 SRE 練習環境，透過故障注入、服務指標（SLI／SLO）與 LLM 追蹤，練習定位與檢視系統問題。",
       "writeLinkIthome": "在 iThome 閱讀系列",
       "writeLink": "GitHub 實作程式碼",
       "writePicksLabel": "精選文章",
@@ -1402,6 +1406,10 @@ export const I18N = {
               "cls": ""
             },
             {
+              "name": "TypeScript",
+              "cls": ""
+            },
+            {
               "name": "C++",
               "cls": ""
             },
@@ -1410,7 +1418,7 @@ export const I18N = {
               "cls": ""
             }
           ],
-          "note": "TypeScript 開發以 AI 輔助完成。"
+          "note": ""
         }
       ]
     },
