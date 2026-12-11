@@ -428,22 +428,22 @@ export const I18N = {
           "linkLabel": "Read the arXiv preprint"
         },
         {
-          "cls": "tilt",
-          "y": "2022",
-          "place": "ICMHI · Japan",
-          "title": "Locating brain hemorrhage",
-          "text": "My first international talk: deep learning to locate hemorrhage in stroke patients.",
-          "award": "Session Best Presenter",
-          "link": "",
-          "linkLabel": ""
+          "cls": "tilt d1",
+          "y": "2025",
+          "place": "Diagnostics · journal",
+          "title": "Detecting demodex mites",
+          "text": "Co-author of a peer-reviewed paper in Diagnostics 15(24).",
+          "award": "",
+          "link": "https://doi.org/10.3390/diagnostics15243204",
+          "linkLabel": "Read the paper"
         },
         {
-          "cls": "tilt d1",
-          "y": "2023",
-          "place": "ICMHI · Japan",
-          "title": "Detecting coronary calcification",
-          "text": "First-author paper on detecting coronary artery calcification with deep learning.",
-          "award": "1st Place · Student Essay",
+          "cls": "tilt d2",
+          "y": "2025.07",
+          "place": "Yuan Ze University · M.Sc. thesis",
+          "title": "CTC image segmentation",
+          "text": "My master’s thesis addressed two questions: how to segment circulating tumor cells in microscopy images, and how to classify culture status from images taken across three time points. I compared segmentation architectures and crop scales, using patient-level stratified cross-validation so images from the same patient never crossed splits. Performance was evaluated with F1 for segmentation and AUC for image-sequence classification. Advisor: Dr. Ting-Ying Chien.",
+          "award": "",
           "link": "",
           "linkLabel": ""
         },
@@ -469,21 +469,21 @@ export const I18N = {
         },
         {
           "cls": "tilt d1",
-          "y": "2025",
-          "place": "Diagnostics · journal",
-          "title": "Detecting demodex mites",
-          "text": "Co-author of a peer-reviewed paper in Diagnostics 15(24).",
-          "award": "",
-          "link": "https://doi.org/10.3390/diagnostics15243204",
-          "linkLabel": "Read the paper"
+          "y": "2023",
+          "place": "ICMHI · Japan",
+          "title": "Detecting coronary calcification",
+          "text": "First-author paper on detecting coronary artery calcification with deep learning.",
+          "award": "1st Place · Student Essay",
+          "link": "",
+          "linkLabel": ""
         },
         {
-          "cls": "tilt d2",
-          "y": "2025.07",
-          "place": "Yuan Ze University · M.Sc. thesis",
-          "title": "CTC image segmentation",
-          "text": "My master’s thesis addressed two questions: how to segment circulating tumor cells in microscopy images, and how to classify culture status from images taken across three time points. I compared segmentation architectures and crop scales, using patient-level stratified cross-validation so images from the same patient never crossed splits. Performance was evaluated with F1 for segmentation and AUC for image-sequence classification. Advisor: Dr. Ting-Ying Chien.",
-          "award": "",
+          "cls": "tilt",
+          "y": "2022",
+          "place": "ICMHI · Japan",
+          "title": "Locating brain hemorrhage",
+          "text": "My first international talk: deep learning to locate hemorrhage in stroke patients.",
+          "award": "Session Best Presenter",
           "link": "",
           "linkLabel": ""
         }
@@ -1128,22 +1128,22 @@ export const I18N = {
           "linkLabel": "閱讀 arXiv 預印本"
         },
         {
-          "cls": "tilt",
-          "y": "2022",
-          "place": "ICMHI · 日本",
-          "title": "腦出血位置偵測",
-          "text": "第一次在國際研討會上台，用深度學習定位中風患者的腦出血。",
-          "award": "Session Best Presenter",
-          "link": "",
-          "linkLabel": ""
+          "cls": "tilt d1",
+          "y": "2025",
+          "place": "Diagnostics · 期刊",
+          "title": "眼部蠕形蟎偵測",
+          "text": "共同作者，論文刊登於 Diagnostics 15(24)。",
+          "award": "",
+          "link": "https://doi.org/10.3390/diagnostics15243204",
+          "linkLabel": "閱讀論文"
         },
         {
-          "cls": "tilt d1",
-          "y": "2023",
-          "place": "ICMHI · 日本",
-          "title": "冠狀動脈鈣化偵測",
-          "text": "第一作者論文，以深度學習偵測冠狀動脈鈣化。",
-          "award": "學生論文競賽 第一名",
+          "cls": "tilt d2",
+          "y": "2025.07",
+          "place": "元智大學 · 碩士論文",
+          "title": "循環腫瘤細胞影像分割",
+          "text": "我的碩士研究聚焦兩個問題：如何在顯微影像中分割循環腫瘤細胞，以及如何以三個時間點的影像判別培養狀態。我比較不同分割架構與裁切尺度，並以病人為單位切分資料進行分層交叉驗證，避免同一病人的影像跨集外洩。論文以 F1 評估分割表現，並以 AUC 評估影像序列分類。指導教授：Dr. Ting-Ying Chien。",
+          "award": "",
           "link": "",
           "linkLabel": ""
         },
@@ -1169,21 +1169,21 @@ export const I18N = {
         },
         {
           "cls": "tilt d1",
-          "y": "2025",
-          "place": "Diagnostics · 期刊",
-          "title": "眼部蠕形蟎偵測",
-          "text": "共同作者，論文刊登於 Diagnostics 15(24)。",
-          "award": "",
-          "link": "https://doi.org/10.3390/diagnostics15243204",
-          "linkLabel": "閱讀論文"
+          "y": "2023",
+          "place": "ICMHI · 日本",
+          "title": "冠狀動脈鈣化偵測",
+          "text": "第一作者論文，以深度學習偵測冠狀動脈鈣化。",
+          "award": "學生論文競賽 第一名",
+          "link": "",
+          "linkLabel": ""
         },
         {
-          "cls": "tilt d2",
-          "y": "2025.07",
-          "place": "元智大學 · 碩士論文",
-          "title": "循環腫瘤細胞影像分割",
-          "text": "我的碩士研究聚焦兩個問題：如何在顯微影像中分割循環腫瘤細胞，以及如何以三個時間點的影像判別培養狀態。我比較不同分割架構與裁切尺度，並以病人為單位切分資料進行分層交叉驗證，避免同一病人的影像跨集外洩。論文以 F1 評估分割表現，並以 AUC 評估影像序列分類。指導教授：Dr. Ting-Ying Chien。",
-          "award": "",
+          "cls": "tilt",
+          "y": "2022",
+          "place": "ICMHI · 日本",
+          "title": "腦出血位置偵測",
+          "text": "第一次在國際研討會上台，用深度學習定位中風患者的腦出血。",
+          "award": "Session Best Presenter",
           "link": "",
           "linkLabel": ""
         }
