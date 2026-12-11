@@ -124,12 +124,10 @@ export const I18N = {
       "h1": "Great demos are easy.",
       "h2": "Systems that keep running are not.",
       "lines": [
-        "I started in a research lab,",
-        "using deep learning to read brain CT and cell microscopy images.",
-        "An internship at a biotech startup showed me the real gap:",
-        "models and prototypes are everywhere, but things that run every day are rare.",
-        "So that became my focus: turning lab needs into systems, wiring up cameras, sensors and GPUs,",
-        "and finding out why when they break at midnight."
+        "I started in a research lab, applying deep learning to brain CT scans and cell microscopy images.",
+        "At a biotech startup, I began building tools for lab workflows and connecting cameras, sensors, and GPUs.",
+        "My work grew from evaluating models to fitting tools into colleagues’ daily workflows",
+        "and investigating failures when they occur."
       ],
       "sign": "Justin · Taoyuan, autumn 2026"
     },
@@ -173,10 +171,10 @@ export const I18N = {
           "stage": "Operating",
           "tone": "success",
           "title": "Keeping systems running, every day",
-          "org": "Cancerfree Biotech · Software Engineer",
-          "a": "Grew internship prototypes into systems that run on their own, and own the moments they break. ",
-          "s": "I also build the internal tools colleagues use every day",
-          "b": ": a company AI desktop assistant, a lab records app that replaced a paid SaaS, a Shopify back office, plus local AI inference and a PubMed RAG pipeline."
+          "org": "Cancerfree Biotech · Software Engineer (Aug. 2025 – Dec. 2026)",
+          "a": "Grew internship prototypes into systems that run on their own, and take ownership when they break. ",
+          "s": "I also build and maintain internal tools",
+          "b": ", including a company-customized fork of an open-source AI desktop assistant, an in-house lab records app that replaced a paid SaaS, a Shopify back office, plus local AI inference and a PubMed knowledge-base retrieval pipeline."
         },
         {
           "when": "2026 →",
@@ -194,7 +192,7 @@ export const I18N = {
       "eyebrow": "What I bring",
       "h1": "Four strengths,",
       "h2": "one engineer.",
-      "lede": "The value I bring to a team. Each strength is backed by systems that have run in production, not just tutorials.",
+      "lede": "I build internal tools, operate services, connect hardware, and conduct applied research.",
       "items": [
         {
           "cls": "tilt",
@@ -223,9 +221,9 @@ export const I18N = {
         {
           "cls": "tilt d2",
           "icon": "sliders",
-          "tag": "Hardware & edge",
+          "tag": "Hardware integration & edge computing",
           "name": "Connect",
-          "desc": "Bringing software into the physical lab: cameras, sensors, edge boards and GPU servers.",
+          "desc": "I connect lab cameras and sensors to monitoring systems, deploy vision models on edge devices, and run language models on GPU servers.",
           "feats": [
             "Raspberry Pi 5 · Jetson Nano · DGX Spark",
             "YOLOv8 and YOLO11 on edge devices",
@@ -237,7 +235,7 @@ export const I18N = {
           "icon": "sparkle",
           "tag": "Applied AI & imaging",
           "name": "Research",
-          "desc": "A foundation in deep learning for medical images, now applied to agent tools and RAG, with the habit of measuring carefully.",
+          "desc": "I use deep learning to analyze medical images, starting with a research question, comparing approaches, and designing experiments to evaluate them.",
           "feats": [
             "PyTorch · OpenCV · CTC segmentation",
             "Agent tools, RAG and MCP integration",
@@ -254,14 +252,14 @@ export const I18N = {
         {
           "cls": "trait t1",
           "n": "01 / 06",
-          "t1": "Research first,",
+          "t1": "Understand the workflow,",
           "t2": "then bring options",
           "icon": "search",
           "kw": "Ambiguity",
-          "a": "When requirements are fuzzy, I don't wait around or start on a hunch. I ",
-          "s": "research the problem and possible directions myself",
-          "b": ", lay out a few options, then align with whoever asked so we choose a path together.",
-          "proof": "Today that means turning a colleague's request into a UI or feature design, having Claude Code or Codex draft the plan, reviewing it, then shipping with tests, CI and a trial run by the person who asked."
+          "a": "When a request is still taking shape, I start by understanding how colleagues work today. I ",
+          "s": "look into the options and agree with the requester on which part of the workflow to address",
+          "b": ".",
+          "proof": "I translate that decision into an interface or feature design, review the implementation plan, run tests and CI checks, and ask the requester to try it. When a trial exposes a mismatch, I revisit the design."
         },
         {
           "cls": "trait t2",
@@ -270,10 +268,10 @@ export const I18N = {
           "t2": "find another way",
           "icon": "branch",
           "kw": "No sunk costs",
-          "a": "For LabMonitor I first trained my own model to read instrument digits. The data was too uniform and it never got reliable. Instead of forcing it, I ",
-          "s": "switched to GPT-4o mini to read the digits",
-          "b": " and got the system working first.",
-          "proof": "Version two now samples 7 instruments every 5 minutes, replacing 8 manual recording rounds a day."
+          "a": "For LabMonitor, I first trained a model to read digits on instrument displays. The training images were too similar for reliable recognition, so I ",
+          "s": "switched to GPT-4o mini to read the displays",
+          "b": " and get the monitoring workflow running.",
+          "proof": "Version two samples 7 instruments every 5 minutes, replacing 8 daily rounds of manual recording."
         },
         {
           "cls": "trait t3",
@@ -327,8 +325,8 @@ export const I18N = {
     },
     "cases": {
       "eyebrow": "Case studies",
-      "h1": "The strengths,",
-      "h2": "in use.",
+      "h1": "Work and",
+      "h2": "personal projects.",
       "items": [
         {
           "cls": "rv",
@@ -352,7 +350,7 @@ export const I18N = {
           "cls": "rv d2",
           "title": "LabReport",
           "meta": "Lab records · replaced Ragic",
-          "text": "Moved the lab's records off Ragic, a paid SaaS, into an in-house app built around its own workflows: reagent lots, per-tube checkout and instrument records, behind company Azure AD. Four subscription seats are already cancelled.",
+          "text": "I migrated the lab’s records from Ragic, a paid SaaS, into LabReport, an in-house app built around its reagent-lot, per-tube checkout, instrument-record, and form workflows, with access controlled through company Azure AD. The first reagent checkout flow included a return step. After lab colleagues explained that once a tube is checked out, multiple forms continue deducting from it, I removed the return step, turned overuse into a warning instead of a hard block, and kept an automatic depleted-tube safeguard. The migration eliminated four Ragic subscription seats.",
           "why": "→ Build",
           "link": "",
           "linkLabel": ""
@@ -822,12 +820,10 @@ export const I18N = {
       "h1": "做出漂亮的 demo 不難，",
       "h2": "讓系統每天穩定運作才難。",
       "lines": [
-        "我從研究室出發，",
-        "用深度學習看懂腦部 CT 和細胞顯微影像。",
-        "在生技新創實習時，我看見真正的缺口：",
-        "模型和原型到處都是，每天都能穩定運作的系統卻很少。",
-        "於是這成了我的重心：把實驗室需求做成系統，接上相機、感測器和 GPU，",
-        "然後在它半夜出狀況時，找出為什麼。"
+        "我從研究室出發，用深度學習分析腦部 CT 和細胞顯微影像。",
+        "到生技新創實習後，我也開始建置實驗室用的工具，串接相機、感測器和 GPU。",
+        "這些經驗讓我的工作從驗證模型，延伸到把工具接進同事的日常流程，",
+        "並在系統出狀況時追查原因。"
       ],
       "sign": "浩廷 · 2026 年秋，桃園"
     },
@@ -871,10 +867,10 @@ export const I18N = {
           "stage": "維運",
           "tone": "success",
           "title": "讓系統每天穩穩地跑",
-          "org": "Cancerfree Biotech · 軟體工程師",
-          "a": "把實習時的原型延伸成每天自動運作的系統，也負責它們出問題的時候。",
-          "s": "同時打造同事每天在用的內部工具",
-          "b": "：公司內部 AI 桌面助理、取代付費 SaaS 的實驗室紀錄系統、Shopify 商店後台，以及本地 AI 推論與 PubMed RAG 流程。"
+          "org": "Cancerfree Biotech · 軟體工程師（2025.08 – 2026.12）",
+          "a": "把實習時的原型延伸成每天自動運作的系統，也負責它們出問題時的排查與修復。",
+          "s": "同時建置並維運多項內部工具",
+          "b": "，包括公司化客製的開源 AI 桌面助理、取代付費 SaaS 的實驗室紀錄系統、Shopify 商店後台，以及本地 AI 推論與 PubMed 知識庫檢索流程。"
         },
         {
           "when": "2026 →",
@@ -892,7 +888,7 @@ export const I18N = {
       "eyebrow": "我能帶來什麼",
       "h1": "四項專長，",
       "h2": "一位工程師。",
-      "lede": "我能為團隊帶來的價值。每一項都有在正式環境運作過的系統作為後盾，不只是教學範例。",
+      "lede": "我建置內部工具、維運服務、串接設備，也做應用研究。",
       "items": [
         {
           "cls": "tilt",
@@ -921,9 +917,9 @@ export const I18N = {
         {
           "cls": "tilt d2",
           "icon": "sliders",
-          "tag": "硬體與邊緣",
+          "tag": "硬體串接與邊緣運算",
           "name": "Connect 連接",
-          "desc": "把軟體帶進實體實驗室：相機、感測器、邊緣板與 GPU 伺服器。",
+          "desc": "把實驗室的攝影機與感測器接入監測系統，在邊緣裝置部署視覺模型，也在 GPU 主機上運行語言模型。",
           "feats": [
             "Raspberry Pi 5 · Jetson Nano · DGX Spark",
             "在邊緣裝置部署 YOLOv8 與 YOLO11",
@@ -935,7 +931,7 @@ export const I18N = {
           "icon": "sparkle",
           "tag": "應用 AI 與醫學影像",
           "name": "Research 研究",
-          "desc": "醫學影像深度學習的研究底子，延伸到 agent 工具與 RAG，以及謹慎量測的習慣。",
+          "desc": "我以深度學習分析醫學影像，從研究問題出發，比較方法並設計驗證。",
           "feats": [
             "PyTorch · OpenCV · CTC 分割",
             "Agent 工具、RAG 與 MCP 整合",
@@ -952,14 +948,14 @@ export const I18N = {
         {
           "cls": "trait t1",
           "n": "01 / 06",
-          "t1": "先查透，",
-          "t2": "再帶著選項來討論",
+          "t1": "先理解流程，",
+          "t2": "再提出選項",
           "icon": "search",
           "kw": "面對模糊",
-          "a": "需求說不清楚的時候，我不會乾等，也不會憑感覺開工。我會先",
-          "s": "自己把問題和可能的技術方向查一輪",
-          "b": "，整理成幾個選項，再回頭跟提出需求的人對齊，一起決定方向。",
-          "proof": "現在的做法是：把同事的需求轉成 UI 或功能設計，讓 Claude Code 或 Codex 產出實作計畫，我審過計畫後再開發，最後跑測試、CI，並請提出需求的同事試用。"
+          "a": "遇到需求還沒定型時，我先了解同事目前怎麼做，",
+          "s": "再查清楚有哪些可行方案，和提出需求的人一起決定要解決哪一步",
+          "b": "。",
+          "proof": "我把決定整理成介面或功能設計，審查實作計畫，透過測試與 CI 檢查，最後請同事試用。試用如果揭露流程理解有落差，我就回到設計修正。"
         },
         {
           "cls": "trait t2",
@@ -968,10 +964,10 @@ export const I18N = {
           "t2": "就換一條路",
           "icon": "branch",
           "kw": "不戀棧",
-          "a": "做 LabMonitor 時，我先自己訓練了讀儀表數字的模型，但資料太相似，怎麼調都不夠穩。我沒有硬撐，",
-          "s": "改用 GPT-4o mini 讀取數字",
-          "b": "，讓系統先能可靠地跑起來。",
-          "proof": "第二版每 5 分鐘取樣 7 台儀器，取代每天 8 輪人工抄錄。"
+          "a": "做 LabMonitor 時，我先訓練模型辨識儀器畫面上的數字。訓練影像太相似，模型的辨識表現不夠穩定，我後來",
+          "s": "改用 GPT-4o mini 判讀數字",
+          "b": "，讓監測流程先跑起來。",
+          "proof": "第二版監測 7 台儀器，每 5 分鐘排程取樣，取代每天 8 輪人工抄錄。"
         },
         {
           "cls": "trait t3",
@@ -1025,8 +1021,8 @@ export const I18N = {
     },
     "cases": {
       "eyebrow": "案例",
-      "h1": "這些專長，",
-      "h2": "實際上線的樣子。",
+      "h1": "工作與",
+      "h2": "個人專案。",
       "items": [
         {
           "cls": "rv",
@@ -1050,7 +1046,7 @@ export const I18N = {
           "cls": "rv d2",
           "title": "LabReport",
           "meta": "實驗室紀錄 · 取代 Ragic",
-          "text": "把實驗室紀錄從付費 SaaS Ragic 搬進依自家流程打造的內部系統：試劑批號、逐管領用、儀器紀錄，並以公司 Azure AD 控管存取。已經減少 4 個訂閱席位。",
+          "text": "我把實驗室原本在付費 SaaS Ragic 的紀錄遷移至自建的內部系統 LabReport，依實驗室流程設計試劑批號、逐管領用、儀器紀錄與表單功能，並以公司 Azure AD 控管存取。第一版試劑領用流程原本包含歸還步驟；經實驗室同事說明試劑管領出後會在多張表單持續扣用，我移除了歸還步驟，將超量扣用改為警告提示，並保留耗盡判定。遷移後，實驗室已取消 4 個 Ragic 訂閱席位。",
           "why": "→ Build",
           "link": "",
           "linkLabel": ""
