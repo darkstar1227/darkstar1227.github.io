@@ -306,10 +306,10 @@ export const I18N = {
           "t2": "taught me about teams",
           "icon": "audio",
           "kw": "Wind band conductor",
-          "a": "In university I spent a year as the wind band's student conductor: planning rehearsals, choosing repertoire, working with instructors. ",
-          "s": "Getting dozens of people moving in one direction",
-          "b": " takes planning and consensus, not orders. I bring that to work.",
-          "proof": "Handled our entry and preparation for the National Student Music Competition."
+          "a": "From August 2021 to July 2022, as student conductor of Yuan Ze University’s wind band, I selected repertoire, managed club schedules and rehearsal progress, coordinated with instructors, and tracked preparations for performances and competitions. ",
+          "s": "That experience taught me to align on goals early",
+          "b": ", check progress, and keep next steps clear for everyone.",
+          "proof": "Handled registration, administrative applications, and rehearsal tracking for the National Student Music Competition for the 2021–22 school year."
         },
         {
           "cls": "trait t6",
@@ -502,7 +502,7 @@ export const I18N = {
           "icon": "audio",
           "kw": "Music",
           "title": "From trombone to the podium",
-          "a": "I played trombone in the Yuan Ze University wind band, then spent 2021–2022 as its student conductor: leading rehearsals and performances, choosing repertoire, and preparing us for the National Student Music Competition.",
+          "a": "I played trombone in Yuan Ze University’s wind band and served as student conductor from August 2021 to July 2022—selecting repertoire, planning rehearsals and performances, coordinating with instructors, and handling registration and preparation for the National Student Music Competition for the 2021–22 school year.",
           "ph": "",
           "b": ""
         },
@@ -520,7 +520,7 @@ export const I18N = {
           "icon": "user",
           "kw": "Group activities",
           "title": "Better together",
-          "a": "I love joining group activities. It's the same reason I loved the band: lots of people, one shared goal.",
+          "a": "I enjoy group activities and working toward a shared goal with other people.",
           "ph": "",
           "b": ""
         }
@@ -1004,10 +1004,10 @@ export const I18N = {
           "t2": "團隊協作",
           "icon": "audio",
           "kw": "管樂社指揮",
-          "a": "大學時我當了一年管樂社學生指揮：規劃排練進度、選曲、跟老師溝通。",
-          "s": "讓幾十個人朝同一個方向前進",
-          "b": "，靠的不是指令，是規劃和共識。這件事我一直帶在工作裡。",
-          "proof": "負責全國學生音樂比賽的報名與備賽。"
+          "a": "2021 年 8 月至 2022 年 7 月擔任元智大學管樂社學生指揮時，我負責選曲、規劃社團行程與排練進度，與指導老師溝通協調，並追蹤演出與比賽的準備狀況。",
+          "s": "這段經驗讓我重視及早對齊目標",
+          "b": "、確認進度，以及讓每個人清楚接下來的步驟。",
+          "proof": "負責 110 學年度全國學生音樂比賽的報名、行政申請與備賽進度追蹤。"
         },
         {
           "cls": "trait t6",
@@ -1200,7 +1200,7 @@ export const I18N = {
           "icon": "audio",
           "kw": "音樂",
           "title": "從長號，到指揮台",
-          "a": "我在元智大學管樂社吹長號，2021–2022 年擔任學生指揮：帶排練與演出、選曲，並帶大家準備全國學生音樂比賽。",
+          "a": "我在元智大學管樂社吹長號，並於 2021 年 8 月至 2022 年 7 月擔任學生指揮：負責選曲、安排排練與演出進度、與指導老師協調，也處理 110 學年度全國學生音樂比賽的報名與備賽準備。",
           "ph": "",
           "b": ""
         },
@@ -1218,7 +1218,7 @@ export const I18N = {
           "icon": "user",
           "kw": "團體活動",
           "title": "一群人更好玩",
-          "a": "我喜歡參加團體活動。理由和喜歡樂團一樣：很多人，一個共同目標。",
+          "a": "我喜歡參加團體活動，也享受和一群人一起為同一個目標努力。",
           "ph": "",
           "b": ""
         }
